@@ -1,0 +1,2 @@
+nodes=1048576 elapsed=508 present=20 undecided=45 sat=2433/6435
+UNSAT nodes=1229415 time=612.9
