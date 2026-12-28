@@ -1,0 +1,5 @@
+# Circulant witnesses: n jumps minhalf
+# edges i-(i+j mod n) for j in jumps
+13 1,5 2
+14 1,4 3
+15 1,4,6 3
